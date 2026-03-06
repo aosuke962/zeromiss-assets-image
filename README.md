@@ -1,0 +1,1 @@
+# zeromiss-assets-image
